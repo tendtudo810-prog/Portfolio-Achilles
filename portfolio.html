@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Achilles</title>
+    <meta name="theme-color" content="#151517">
+
+    <!-- Fontes: Playfair/Oswald (nav) + Geist/Newsreader (halo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Oswald:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Newsreader:opsz,wght@6..72,300..500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a class="logo" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                    <g fill="none" stroke="rgb(255, 255, 255)" stroke-width="35" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M170 215 L65 320 L170 425" />
+                        <path d="M470 215 L575 320 L470 425" />
+                        <path d="M385 85 L255 555" />
+                    </g>
+                </svg>
+                Achilles
+            </a>
+            <div class="nav-right">
+                <a href="#performance">Performance</a>
+                <a href="#features">Features</a>
+                <a class="cta" href="https://www.linkedin.com/in/gabriel-aquiles-b8b054283/" target="_blank"
+                    rel="noopener">LinkedIn</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero" aria-label="halo">
+        <div class="stage" id="stage" aria-hidden="true"><canvas id="gl"></canvas><canvas id="fx"></canvas></div>
+        <div class="copy" id="copy">
+            <h1 class="wordmark rise">halo</h1>
+            <p class="lede rise"><span>The P3 palette kit,</span><span>crafted for screens.</span></p>
+            <div class="tabs rise" role="tablist" aria-label="Install method">
+                <button class="tab" role="tab" aria-selected="true"
+                    data-cmd="Install halo in my site, then npx halo">Tokens</button><span class="dot">·</span>
+                <button class="tab" role="tab" aria-selected="false"
+                    data-cmd="@import &quot;halo/p3.css&quot;;">CSS</button><span class="dot">·</span>
+                <button class="tab" role="tab" aria-selected="false"
+                    data-cmd="Sync halo swatches into your Figma file">Figma</button><span class="dot">·</span>
+                <button class="tab" role="tab" aria-selected="false"
+                    data-cmd="GET api.halo.dev/v1/palette?space=p3">API</button>
+            </div>
+            <div class="cmd rise"><span class="cmd-text" id="cmd">Install halo in my site, then npx halo</span>
+                <button class="copy-btn" id="copybtn" aria-label="Copy command">
+                    <svg class="cp" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="8" y="8" width="12" height="12" rx="3" />
+                        <rect x="4" y="4" width="12" height="12" rx="3" />
+                    </svg>
+                    <svg class="ok" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m5 12.5 4.5 4.5L19 7.5" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="js/portfolio.js"></script>
+</body>
+
+</html>
