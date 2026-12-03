@@ -108,9 +108,11 @@ header .nav-right .cta:hover {
   header nav {
     padding: 16px 20px;
   }
+
   header .nav-right {
     gap: 18px;
   }
+
   header .nav-right a {
     font-size: 15px;
   }
@@ -174,7 +176,7 @@ header .nav-right .cta:hover {
   pointer-events: none;
 }
 
-.copy > * {
+.copy>* {
   pointer-events: auto;
 }
 
@@ -245,12 +247,10 @@ header .nav-right .cta:hover {
   right: 0;
   top: 0;
   height: 1px;
-  background: linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 0.28),
-    rgba(255, 255, 255, 0.08) 70%,
-    transparent
-  );
+  background: linear-gradient(90deg,
+      rgba(255, 255, 255, 0.28),
+      rgba(255, 255, 255, 0.08) 70%,
+      transparent);
 }
 
 .cmd-text {
@@ -301,17 +301,60 @@ header .nav-right .cta:hover {
   animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
 
-.copy > :nth-child(2) {
+.copy> :nth-child(2) {
   animation-delay: 0.08s;
 }
 
-.copy > :nth-child(3) {
+.copy> :nth-child(3) {
   animation-delay: 0.16s;
 }
 
-.copy > :nth-child(4) {
+.copy> :nth-child(4) {
   animation-delay: 0.24s;
 }
+
+/* Montar um bento grid*/
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 180px;
+  gap: 16px;
+  width: 70%;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: left;
+}
+
+.bento-card {
+  min-width: 0;
+  background: #0b0d11;
+  border-radius: 16px;
+  padding: 24px;
+  border: 2px solid #53535349;
+  background: rgba(58, 58, 58, 0.2); /* precisa de transparência */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.card-main {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.video-bento {
+  width: 70%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.card-description {
+  grid-column: span 2;
+}
+/*Fim do bento grid*/
 
 @keyframes rise {
   to {
@@ -352,6 +395,7 @@ header .nav-right .cta:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .rise,
   .stage {
     animation: none;
