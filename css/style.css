@@ -359,7 +359,8 @@ header .nav-right .cta:hover {
 .bento-card h2,
 .bento-card p {
   position: relative;
-  z-index: 1; /* texto acima da arte */
+  z-index: 1;
+  /* texto acima da arte */
 }
 
 .bento-art {
@@ -385,7 +386,7 @@ header .nav-right .cta:hover {
 }
 
 .card-software {
-  background-image: url(/fotos/bento-blender-art.svg);  
+  background-image: url(/fotos/bento-blender-art.svg);
 }
 
 .card-description {
@@ -403,14 +404,17 @@ header .nav-right .cta:hover {
     grid-template-columns: 1fr;
     grid-auto-rows: 200px;
   }
+
   .card-main,
   .card-description {
     grid-column: span 1;
     grid-row: span 1;
   }
+
   .card-main {
     grid-row: span 2;
   }
+
   .bento-card p,
   .card-main p,
   .card-lighting p {
@@ -429,6 +433,7 @@ header .nav-right .cta:hover {
     max-width: 100%;
   }
 }
+
 /* Titulo da secao */
 .text {
   width: min(1100px, 90%);
@@ -440,8 +445,66 @@ header .nav-right .cta:hover {
   font-weight: 500;
   letter-spacing: -0.03em;
 }
+
 /* Fim do bento grid */
 
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+.featured-section {
+  width: min(1100px, 90%);
+  margin: 96px auto 24px;
+}
+
+.featured {
+  position: relative;
+  min-width: 0;
+  width: 20%;
+  height: clamp(300px, 33vw, 420px);
+  z-index: 1;
+  color: white;
+  font-size: 12px;
+  text-align: left;
+  border: 1px solid #525252cb;
+  border-radius: 10px;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.featured-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  opacity: 60%;
+  object-fit: cover;
+}
+
+.featured h2 {
+  font-size: 20px;
+}
+
+.featured p {
+  font-size: 14px;
+}
+
+.featured h2,
+.featured p {
+  position: relative;
+  z-index: 1;
+  top: 85%;
+}
 
 @keyframes rise {
   to {
