@@ -506,6 +506,69 @@ header .nav-right .cta:hover {
   top: 85%;
 }
 
+.about-vid {
+  width: 150%;
+  opacity: 50%;
+  -webkit-mask-image: linear-gradient(to top, transparent, #101828 60%, #101828 40%, transparent);
+  mask-image: linear-gradient(to top, transparent, #101828 40%, #101828 60%, transparent);
+}
+
+.txt {
+  background: transparent;
+  position: absolute;
+  top: 440%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.txt h1 {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.txt p {
+  font-size: clamp(14px, 1.5vw, 18px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.btn {
+  margin-top: 5vh;
+  display: flex;
+  gap: 20px;
+}
+
+.git {
+  background-color: white;
+  color: black;
+  text-decoration: none;
+  padding: 20px;
+  border-radius: 5px;
+  transition: 0.6s;
+}
+
+.git:hover {
+  transform: scale(1.2);
+  background-color: #000;
+  border: 1px solid #58585894;
+  color: white;
+  transition: 0.6s;
+}
+
+.linkedin {
+  background-color: rgb(26, 65, 180);
+  color: white;
+  text-decoration: none;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+
+
 @keyframes rise {
   to {
     opacity: 1;
