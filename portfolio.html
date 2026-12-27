@@ -57,7 +57,7 @@
           disable-zoom
           auto-rotate
           auto-rotate-delay="0"
-          rotation-per-second="5deg"
+          rotation-per-second="2deg"
           interaction-prompt="none"
           shadow-intensity="1"
           exposure="1"
@@ -68,8 +68,62 @@
     <main>
       <section>
         <div class="projetos">
-          <h1>projetos</h1>
-          <p>Discover a curated collection of my 3D projects, showcasing the creative process behind each visual experience. From initial concepts and detailed modeling to realistic materials, carefully crafted lighting, and final rendering, every project represents an exploration of creativity, technique, and visual storytelling. My goal is to transform ideas into immersive digital experiences, combining attention to detail with a commitment to realism and artistic quality.</p>
+          <h1>projects</h1>
+          <p>
+            Discover a curated collection of my 3D projects, showcasing the
+            creative process behind each visual experience. From initial
+            concepts and detailed modeling to realistic materials, carefully
+            crafted lighting, and final rendering, every project represents an
+            exploration of creativity, technique, and visual storytelling. My
+            goal is to transform ideas into immersive digital experiences,
+            combining attention to detail with a commitment to realism and
+            artistic quality.
+          </p>
+        </div>
+
+        <div class="container-model">
+          <model-viewer
+            alt="3D Model"
+            src="assets/mclaren_p1__www.vecarz.com.glb"
+            class="model1"
+            autoplay
+            disable-zoom
+            camera-controls
+            rotation-per-second="2deg"
+            auto-rotate
+            auto-rotate-delay="0"
+            interaction-prompt="none"
+            shadow-intensity="1"
+            exposure="1"
+          ></model-viewer>
+        </div>
+
+        <div class="container-model1">
+          <model-viewer
+            alt="3D Model"
+            src="assets/Katana.glb"
+            class="model2"
+            autoplay
+            disable-zoom
+            camera-controls
+            interaction-prompt="none"
+            shadow-intensity="1"
+            exposure="1"
+          ></model-viewer>
+        </div>
+
+        <div class="container-model2">
+          <model-viewer
+            alt="3D Model"
+            src="assets/Karambit.glb"
+            class="model3"
+            autoplay
+            disable-zoom
+            camera-controls
+            interaction-prompt="none"
+            shadow-intensity="1"
+            exposure="1"
+          ></model-viewer>
         </div>
       </section>
     </main>
