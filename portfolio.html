@@ -18,9 +18,20 @@
         </div>
 
         <div class="itens">
-          <a href="portfolio.html" class="btn-home">3d Modeling</a>
+          <a href="portfolio.html">3d Modeling</a>
           <a href="#">Design</a>
           <a href="#">Programming</a>
+        </div>
+
+        <div class="btn">
+          <a href="https://github.com/tendtudo810-prog  " class="git"
+            >Git Hub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/gabriel-aquiles-b8b054283/"
+            class="link"
+            >LinkedIn</a
+          >
         </div>
       </nav>
     </header>
@@ -28,8 +39,44 @@
     <section>
       <div class="nome">
         <h1>gabriel</h1>
-        <p>Transforming ideas into immersive 3D experiences through realistic modeling, cinematic lighting, and meticulous attention to detail. Every project is an opportunity to bring imagination to life.</p>
+        <p>
+          Transforming ideas into immersive 3D experiences through realistic
+          modeling, cinematic lighting, and meticulous attention to detail.
+          Every project is an opportunity to bring imagination to life.
+        </p>
+        <label for="#"> 3D PROJECTS</label>
+      </div>
+
+      <div class="model-container">
+        <model-viewer
+          alt="3D Model"
+          src="assets/2014_-_porsche_918_spyder_rigged__mid-poly.glb"
+          class="model"
+          autoplay
+          camera-controls
+          disable-zoom
+          auto-rotate
+          auto-rotate-delay="0"
+          rotation-per-second="5deg"
+          interaction-prompt="none"
+          shadow-intensity="1"
+          exposure="1"
+        ></model-viewer>
       </div>
     </section>
+
+    <main>
+      <section>
+        <div class="projetos">
+          <h1>projetos</h1>
+          <p>Discover a curated collection of my 3D projects, showcasing the creative process behind each visual experience. From initial concepts and detailed modeling to realistic materials, carefully crafted lighting, and final rendering, every project represents an exploration of creativity, technique, and visual storytelling. My goal is to transform ideas into immersive digital experiences, combining attention to detail with a commitment to realism and artistic quality.</p>
+        </div>
+      </section>
+    </main>
+
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"
+    ></script>
   </body>
 </html>
