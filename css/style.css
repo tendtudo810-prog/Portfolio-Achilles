@@ -468,3 +468,104 @@ footer a:hover { text-decoration: underline; }
 span {
   font-size: 14px;
 }
+
+/* ==========================================================
+  RESPONSIVIDADE (tablet e mobile)
+  Acima de 1199px vale o layout original.
+========================================================== */
+
+@media (max-width: 1199px) {
+  :root { --pad: clamp(1.25rem, 6vw, 4rem); }
+
+  .logo, .itens, .btn, .nome, .model-container, .projetos,
+  .container-model, .container-model1, .container-model2,
+  .container-model3, .container-model4, .model4, .model5,
+  .videos-section, .contato, .title, footer {
+    position: static;
+    transform: none;
+  }
+
+  /* Navegação */
+  header nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    padding: calc(1rem + env(safe-area-inset-top, 0px)) var(--pad) 0;
+  }
+  .itens { order: 3; width: 100%; flex-wrap: wrap; gap: 0 1.75rem; }
+  .itens a { padding: 0.75rem 0; }
+  .btn { gap: 0.5rem; }
+  .git, .link { padding: 0.75rem 1rem; }
+  .git:hover, .link:hover { transform: none; }
+
+  /* Hero */
+  body > section { display: flex; flex-direction: column; padding: 2rem var(--pad) 3rem; }
+  .nome h1 { font-size: clamp(4rem, 23vw, 12.5rem); letter-spacing: -0.075em; line-height: 1; }
+  .nome p { width: auto; max-width: 34rem; font-size: clamp(0.875rem, 1.6vw, 1rem); line-height: 1.6; }
+  .nome label { margin-top: 1rem; }
+  .model-container { width: 100%; height: clamp(18rem, 55svh, 36rem); }
+
+  /* Projetos */
+  main > section:first-child {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding: 3rem var(--pad);
+  }
+  .projetos, .container-model { grid-column: 1 / -1; }
+  .projetos h1 { font-size: clamp(3.5rem, 20vw, 12.5rem); letter-spacing: -0.075em; line-height: 1; }
+  .projetos p { max-width: 40rem; font-size: clamp(0.875rem, 1.6vw, 1rem); line-height: 1.6; }
+  .projetos label { margin-top: 1rem; }
+  .container-model { width: 100%; height: clamp(17rem, 55vw, 32rem); }
+  .container-model1, .container-model2 { width: 100%; height: clamp(15rem, 40vw, 22rem); }
+
+  /* Vídeos */
+  .videos-section { width: 100%; padding: 4rem var(--pad); }
+  .videos-header h1 { font-size: clamp(2.25rem, 7vw, 3.4375rem); }
+
+  /* Contato */
+  .contato {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 3rem var(--pad);
+  }
+  .title { order: -1; grid-column: 1 / -1; }
+  .title h1 { font-size: clamp(3.5rem, 22vw, 12.5rem); letter-spacing: -0.075em; line-height: 1; }
+  .title label { font-size: clamp(1.375rem, 4vw, 1.875rem); }
+  .container-model3, .container-model4 { width: 100%; height: clamp(16rem, 45vw, 28rem); }
+  .model4, .model5 { width: 100%; height: 100%; }
+
+  /* Footer */
+  footer { margin: 0 var(--pad); padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px)); }
+  footer nav { flex-wrap: wrap; gap: 0 1.25rem; }
+  footer a { display: inline-block; padding: 0.625rem 0; }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .videos-grid > :last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 599px) {
+  main > section:first-child, .contato { grid-template-columns: minmax(0, 1fr); }
+  .container-model3, .container-model4 { height: clamp(16rem, 85vw, 24rem); }
+}
+
+/* Celular na horizontal */
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 1199px) {
+  body > section { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 1rem; }
+  .nome h1 { font-size: clamp(3.5rem, 11vw, 7rem); }
+  .model-container, .container-model, .container-model1, .container-model2,
+  .container-model3, .container-model4 { height: 80svh; min-height: 14rem; }
+  .video, .shoe, .bmw { height: max(17rem, 85svh); }
+}
+
+/* Desktop estreito: evita que os títulos gigantes sejam cortados */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .nome h1, .projetos h1, .title h1 { font-size: 13.9vw; letter-spacing: -0.075em; }
+  .git, .link { white-space: nowrap; }
+  .projetos { left: 66%; }
+  .model-container { width: 44vw; }
+}
