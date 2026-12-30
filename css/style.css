@@ -2,9 +2,11 @@
   GLOBAL
 ========================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@800&display=swap");
 
-:root { --ink: #21170F; }
+:root {
+  --ink: #21170f;
+}
 
 * {
   margin: 0;
@@ -40,10 +42,12 @@ body {
   font-family: Inter, system-ui, sans-serif;
   font-size: 20px;
   line-height: 1.2;
+  color: #c9a45c;
 }
 
 .dot {
   font-size: 25px;
+  color: #c9a45c;
 }
 
 /* Nav */
@@ -83,35 +87,35 @@ body {
 }
 
 .git {
-  background: #ededed;
+  background: #151517;
   padding: 15px 20px;
   text-decoration: none;
-  color: #151517;
+  color: #c9a45c;
+  border: 1px solid #4b4b4b65;
   border-radius: 4px;
   transition: 0.6s;
 }
 
 .git:hover {
-  background-color: #151517;
-  color: #cfcfcf;
+  background-color: #c9a45c;
+  color: black;
   border: 1px solid #4b4b4b65;
   transform: scale(1.2);
   transition: 0.6s;
 }
 
 .link {
-  background-color: #3131a0;
+  background-color: #c9a45c;
   padding: 15px 20px;
   text-decoration: none;
   color: #151517;
-  color: #f3f3ea;
   border-radius: 4px;
   transition: 0.6s;
 }
 
 .link:hover {
   background-color: #151517;
-  color: #cfcfcf;
+  color: #c9a45c;
   border: 1px solid #4b4b4b65;
   transform: scale(1.2);
   transition: 0.6s;
@@ -134,17 +138,25 @@ body {
   color: #cfcfcf;
   letter-spacing: -15px;
   font-weight: 800;
+
+  /* Código para color gradient em texto */
+  background: linear-gradient(to left, #ffffff00, #c9a45c);
+  background-clip: text;
+  color: transparent;
+  /* Fim do código */
 }
 
 .nome p {
   font-size: 13px;
   width: 70%;
+  color: #a6a29b;
 }
 
 .nome label {
   font-size: 11px;
   margin-top: 5vh;
   font-weight: 600;
+  color: #c9a45c;
 }
 
 .model-container {
@@ -178,16 +190,21 @@ body {
   color: #cfcfcf;
   letter-spacing: -15px;
   font-weight: 1000;
+  background: linear-gradient(to right, #ffffff00, #c9a45c);
+  background-clip: text;
+  color: transparent;
 }
 
 .projetos p {
   font-size: 13px;
+  color: #a6a29b;
 }
 
 .projetos label {
   font-size: 11px;
   margin-top: 3vh;
   font-weight: 600;
+  color: #c9a45c;
 }
 
 /* Modelo 1 da section projetos*/
@@ -265,11 +282,12 @@ body {
   color: #f3f3ea;
   letter-spacing: -2px;
   margin-bottom: 12px;
+  color: #e5e5e5;
 }
 
 .videos-header p {
   font-size: 13px;
-  color: #cfcfcf;
+  color: #a6a29b;
 }
 
 /* GRID */
@@ -434,6 +452,9 @@ body {
   color: #cfcfcf;
   letter-spacing: -15px;
   font-weight: 800;
+  background: linear-gradient(to left, #ffffff00, #c9a45c);
+  background-clip: text;
+  color: transparent;
 }
 
 .title label {
@@ -441,6 +462,7 @@ body {
   color: #f3f3ea;
   letter-spacing: -2px;
   margin-bottom: 12px;
+  color: #c9a45c;
 }
 
 /* Footer */
@@ -461,9 +483,17 @@ footer {
   font-size: 13px;
 }
 
-footer nav { display: flex; gap: 20px; }
-footer a { color: inherit; text-decoration: none; }
-footer a:hover { text-decoration: underline; }
+footer nav {
+  display: flex;
+  gap: 20px;
+}
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
 
 span {
   font-size: 14px;
@@ -475,12 +505,27 @@ span {
 ========================================================== */
 
 @media (max-width: 1199px) {
-  :root { --pad: clamp(1.25rem, 6vw, 4rem); }
+  :root {
+    --pad: clamp(1.25rem, 6vw, 4rem);
+  }
 
-  .logo, .itens, .btn, .nome, .model-container, .projetos,
-  .container-model, .container-model1, .container-model2,
-  .container-model3, .container-model4, .model4, .model5,
-  .videos-section, .contato, .title, footer {
+  .logo,
+  .itens,
+  .btn,
+  .nome,
+  .model-container,
+  .projetos,
+  .container-model,
+  .container-model1,
+  .container-model2,
+  .container-model3,
+  .container-model4,
+  .model4,
+  .model5,
+  .videos-section,
+  .contato,
+  .title,
+  footer {
     position: static;
     transform: none;
   }
@@ -494,18 +539,51 @@ span {
     gap: 0.75rem 1rem;
     padding: calc(1rem + env(safe-area-inset-top, 0px)) var(--pad) 0;
   }
-  .itens { order: 3; width: 100%; flex-wrap: wrap; gap: 0 1.75rem; }
-  .itens a { padding: 0.75rem 0; }
-  .btn { gap: 0.5rem; }
-  .git, .link { padding: 0.75rem 1rem; }
-  .git:hover, .link:hover { transform: none; }
+  .itens {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0 1.75rem;
+  }
+  .itens a {
+    padding: 0.75rem 0;
+  }
+  .btn {
+    gap: 0.5rem;
+  }
+  .git,
+  .link {
+    padding: 0.75rem 1rem;
+  }
+  .git:hover,
+  .link:hover {
+    transform: none;
+  }
 
   /* Hero */
-  body > section { display: flex; flex-direction: column; padding: 2rem var(--pad) 3rem; }
-  .nome h1 { font-size: clamp(4rem, 23vw, 12.5rem); letter-spacing: -0.075em; line-height: 1; }
-  .nome p { width: auto; max-width: 34rem; font-size: clamp(0.875rem, 1.6vw, 1rem); line-height: 1.6; }
-  .nome label { margin-top: 1rem; }
-  .model-container { width: 100%; height: clamp(18rem, 55svh, 36rem); }
+  body > section {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem var(--pad) 3rem;
+  }
+  .nome h1 {
+    font-size: clamp(4rem, 23vw, 12.5rem);
+    letter-spacing: -0.075em;
+    line-height: 1;
+  }
+  .nome p {
+    width: auto;
+    max-width: 34rem;
+    font-size: clamp(0.875rem, 1.6vw, 1rem);
+    line-height: 1.6;
+  }
+  .nome label {
+    margin-top: 1rem;
+  }
+  .model-container {
+    width: 100%;
+    height: clamp(18rem, 55svh, 36rem);
+  }
 
   /* Projetos */
   main > section:first-child {
@@ -514,16 +592,41 @@ span {
     gap: 1.5rem;
     padding: 3rem var(--pad);
   }
-  .projetos, .container-model { grid-column: 1 / -1; }
-  .projetos h1 { font-size: clamp(3.5rem, 20vw, 12.5rem); letter-spacing: -0.075em; line-height: 1; }
-  .projetos p { max-width: 40rem; font-size: clamp(0.875rem, 1.6vw, 1rem); line-height: 1.6; }
-  .projetos label { margin-top: 1rem; }
-  .container-model { width: 100%; height: clamp(17rem, 55vw, 32rem); }
-  .container-model1, .container-model2 { width: 100%; height: clamp(15rem, 40vw, 22rem); }
+  .projetos,
+  .container-model {
+    grid-column: 1 / -1;
+  }
+  .projetos h1 {
+    font-size: clamp(3.5rem, 20vw, 12.5rem);
+    letter-spacing: -0.075em;
+    line-height: 1;
+  }
+  .projetos p {
+    max-width: 40rem;
+    font-size: clamp(0.875rem, 1.6vw, 1rem);
+    line-height: 1.6;
+  }
+  .projetos label {
+    margin-top: 1rem;
+  }
+  .container-model {
+    width: 100%;
+    height: clamp(17rem, 55vw, 32rem);
+  }
+  .container-model1,
+  .container-model2 {
+    width: 100%;
+    height: clamp(15rem, 40vw, 22rem);
+  }
 
   /* Vídeos */
-  .videos-section { width: 100%; padding: 4rem var(--pad); }
-  .videos-header h1 { font-size: clamp(2.25rem, 7vw, 3.4375rem); }
+  .videos-section {
+    width: 100%;
+    padding: 4rem var(--pad);
+  }
+  .videos-header h1 {
+    font-size: clamp(2.25rem, 7vw, 3.4375rem);
+  }
 
   /* Contato */
   .contato {
@@ -532,40 +635,104 @@ span {
     gap: 1rem;
     padding: 3rem var(--pad);
   }
-  .title { order: -1; grid-column: 1 / -1; }
-  .title h1 { font-size: clamp(3.5rem, 22vw, 12.5rem); letter-spacing: -0.075em; line-height: 1; }
-  .title label { font-size: clamp(1.375rem, 4vw, 1.875rem); }
-  .container-model3, .container-model4 { width: 100%; height: clamp(16rem, 45vw, 28rem); }
-  .model4, .model5 { width: 100%; height: 100%; }
+  .title {
+    order: -1;
+    grid-column: 1 / -1;
+  }
+  .title h1 {
+    font-size: clamp(3.5rem, 22vw, 12.5rem);
+    letter-spacing: -0.075em;
+    line-height: 1;
+  }
+  .title label {
+    font-size: clamp(1.375rem, 4vw, 1.875rem);
+  }
+  .container-model3,
+  .container-model4 {
+    width: 100%;
+    height: clamp(16rem, 45vw, 28rem);
+  }
+  .model4,
+  .model5 {
+    width: 100%;
+    height: 100%;
+  }
 
   /* Footer */
-  footer { margin: 0 var(--pad); padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px)); }
-  footer nav { flex-wrap: wrap; gap: 0 1.25rem; }
-  footer a { display: inline-block; padding: 0.625rem 0; }
+  footer {
+    margin: 0 var(--pad);
+    padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+  }
+  footer nav {
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+  }
+  footer a {
+    display: inline-block;
+    padding: 0.625rem 0;
+  }
 }
 
 @media (min-width: 601px) and (max-width: 900px) {
-  .videos-grid > :last-child { grid-column: 1 / -1; }
+  .videos-grid > :last-child {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 599px) {
-  main > section:first-child, .contato { grid-template-columns: minmax(0, 1fr); }
-  .container-model3, .container-model4 { height: clamp(16rem, 85vw, 24rem); }
+  main > section:first-child,
+  .contato {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .container-model3,
+  .container-model4 {
+    height: clamp(16rem, 85vw, 24rem);
+  }
 }
 
 /* Celular na horizontal */
 @media (orientation: landscape) and (max-height: 500px) and (max-width: 1199px) {
-  body > section { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 1rem; }
-  .nome h1 { font-size: clamp(3.5rem, 11vw, 7rem); }
-  .model-container, .container-model, .container-model1, .container-model2,
-  .container-model3, .container-model4 { height: 80svh; min-height: 14rem; }
-  .video, .shoe, .bmw { height: max(17rem, 85svh); }
+  body > section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 1rem;
+  }
+  .nome h1 {
+    font-size: clamp(3.5rem, 11vw, 7rem);
+  }
+  .model-container,
+  .container-model,
+  .container-model1,
+  .container-model2,
+  .container-model3,
+  .container-model4 {
+    height: 80svh;
+    min-height: 14rem;
+  }
+  .video,
+  .shoe,
+  .bmw {
+    height: max(17rem, 85svh);
+  }
 }
 
 /* Desktop estreito: evita que os títulos gigantes sejam cortados */
 @media (min-width: 1200px) and (max-width: 1439px) {
-  .nome h1, .projetos h1, .title h1 { font-size: 13.9vw; letter-spacing: -0.075em; }
-  .git, .link { white-space: nowrap; }
-  .projetos { left: 66%; }
-  .model-container { width: 44vw; }
+  .nome h1,
+  .projetos h1,
+  .title h1 {
+    font-size: 13.9vw;
+    letter-spacing: -0.075em;
+  }
+  .git,
+  .link {
+    white-space: nowrap;
+  }
+  .projetos {
+    left: 66%;
+  }
+  .model-container {
+    width: 44vw;
+  }
 }

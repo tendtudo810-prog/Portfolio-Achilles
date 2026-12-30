@@ -1,0 +1,272 @@
+/* ==========================================================
+  GLOBAL
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@800&display=swap');
+
+:root { 
+  --ink: #21170F;
+  --borda: 1px solid rgba(201, 164, 92, 0.45); 
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  background-color: #181716;
+  color: #ededed;
+  font-family: "Geist", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* Logo */
+
+.logo {
+  position: absolute;
+  top: 8%;
+  left: 7%;
+  transform: translate(-50%, -50%);
+  justify-content: center;
+}
+
+.logo-btn {
+  color: #f3f3ea;
+  text-decoration: none;
+  font-weight: 700;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #C9A45C;
+}
+
+.dot {
+  font-size: 25px;
+  color: #C9A45C;
+}
+
+/* Nav */
+
+.itens {
+  display: flex;
+  gap: 30px;
+  position: absolute;
+  top: 8.5%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+}
+
+.itens a {
+  text-decoration: none;
+  color: #f3f3ea;
+  transition: 0.6s;
+}
+
+.itens a:hover {
+  color: #f3f3eaa1;
+  transition: 0.6s;
+}
+
+/* Botões para redes */
+
+.btn {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  top: 8%;
+  left: 83%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  z-index: 10;
+}
+
+.git {
+  background: #151517;
+  padding: 15px 20px;
+  text-decoration: none;
+  color: #C9A45C;
+  border: 1px solid #4b4b4b65;
+  border-radius: 4px;
+  transition: 0.6s;
+}
+
+.git:hover {
+  background-color: #C9A45C;
+  color: black;
+  border: 1px solid #4b4b4b65;
+  transform: scale(1.2);
+  transition: 0.6s;
+}
+
+.link {
+  background-color: #C9A45C;
+  padding: 15px 20px;
+  text-decoration: none;
+  color: #151517;
+  border-radius: 4px;
+  transition: 0.6s;
+}
+
+.link:hover {
+  background-color: #151517;
+  color: #C9A45C;
+  border: 1px solid #4b4b4b65;
+  transform: scale(1.2);
+  transition: 0.6s;
+}
+
+/* Início da hero */
+
+.design {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: absolute;
+  top: 50%;
+  left: 36%;
+  transform: translate(-50%, -50%);
+}
+
+.design h1 {
+  font-size: 180px;
+  letter-spacing: -15px;
+  font-weight: 800;
+  
+  /* Código para color gradient em texto */
+  background: linear-gradient(to left, #ffffff00, #C9A45C);
+  background-clip: text;
+  color: transparent;
+  /* Fim do código */
+
+}
+
+.design p {
+  font-size: 13px;
+  width: 70%;
+  color: #a6a29b;
+}
+
+.design label {
+  font-size: 11px;
+  margin-top: 5vh;
+  font-weight: 600;
+  color: #C9A45C;
+}
+
+/* Cor e espessura da borda: mude só aqui */
+:root {
+  
+}
+
+/* Barra do topo (vale para o pc e o tablet) */
+.fa-circle {
+  box-sizing: border-box;
+  border: var(--borda);
+  padding: 15px;
+  width: 100%;
+  font-size: 5px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+/* Display de foto pc */
+
+.image-set {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  height: 70%;
+  justify-content: center;
+  position: absolute;
+  top: 60%;
+  left: 75%;
+  transform: translate(-50%, -50%);
+}
+
+.shot {
+  box-sizing: border-box;
+  padding: 30px;
+  width: 100%;
+  height: 100%;
+  border: var(--borda);
+  border-top: 0; /* a barra já faz essa linha */
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  background-image: url(/fotos/Group\ 30.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  box-shadow: 10px 10px 20px rgba(235, 185, 19, 0.199);
+}
+
+/* Modelo tablet */
+
+.tablet-set {
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  height: 35%;
+  justify-content: center;
+  position: absolute;
+  top: 80%;
+  left: 63%;
+  transform: translate(-50%, -50%);
+  background: #191919;
+  border-radius: 10px; /* evita cantos escuros sobrando */
+}
+
+.tablet {
+  box-sizing: border-box;
+  padding: 30px;
+  width: 100%;
+  height: 100%;
+  border: var(--borda);
+  border-top: 0;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  background-color: #191919;
+  background-image: url(/fotos/portfolio_tablet.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Modelo celular */
+
+.cellphone-set {
+  display: flex;
+  flex-direction: column;
+  width: 12%;
+  height: 35%;
+  justify-content: center;
+  position: absolute;
+  top: 85%;
+  left: 92%;
+  transform: translate(-50%, -50%);
+  background: #191919;
+  border-radius: 10px; /* evita cantos escuros sobrando */  
+}
+
+.cell {
+  box-sizing: border-box;
+  padding: 30px;
+  width: 100%;
+  height: 100%;
+  border: var(--borda);
+  border-top: 0;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  background-color: #191919;
+  background-image: url(/fotos/Portfólio\ Minimalista\ Preto\ e\ Dourado.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
