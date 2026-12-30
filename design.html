@@ -1,62 +1,187 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriel Aquiles - Design Portfolio</title>
-    <link rel="stylesheet" href="css/design.css">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>gabriel. — Design</title>
     <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;800&display=swap"
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
-</head>
-<body>
-    <header>
-      <nav>
-        <div class="logo">
-          <a href="index.html" class="logo-btn">gabriel</a><span class="dot">.</span>
-        </div>
+    <link rel="stylesheet" href="css/design.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html"><b>gabriel.</b></a>
+      <a href="#process">Process</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="https://github.com/tendtudo810-prog" target="_blank">GitHub</a>
+      <a class="q" href="https://www.linkedin.com/in/gabriel-aquiles-b8b054283/" target="_blank">LinkedIn</a>
+    </nav>
+    <div class="curtain" id="curtain" aria-hidden="true"></div>
 
-        <div class="itens">
-          <a href="index.html">3d Modeling</a>
-          <a href="design.html">Design</a>
-          <a href="#">Programming</a>
+    <section id="hero">
+      <div class="stick">
+        <div
+          class="screen"
+          role="img"
+          aria-label="Wireframe turning into a finished landing page"
+        >
+          <div class="wire">
+            <i style="inset: 6% 5% 85% 5%"></i
+            ><i style="inset: 28% 22% 56% 22%"></i
+            ><i style="inset: 50% 30% 37% 30%"></i
+            ><i style="inset: 70% 34% 20% 34%"></i>
+          </div>
+          <div class="final" id="final"></div>
         </div>
-
-        <div class="btn">
-          <a href="https://github.com/tendtudo810-prog" target="_blank" class="git"
-            >Git Hub</a
-          >
-          <a
-            href="https://www.linkedin.com/in/gabriel-aquiles-b8b054283/"
-            class="link" target="_blank"
-            >LinkedIn</a
-          >
+        <div class="copy" id="copyA">
+          <p>Scroll to watch a wireframe become a finished interface.</p>
+          <h1><span>Ideas on screen</span><span>start as lines —</span></h1>
         </div>
-      </nav>
-    </header>
-
-    <section>
-        <div class="design">
-            <h1>design</h1>
-            <p>Transforming ideas into impactful visual experiences through thoughtful design, creative direction, and attention to every detail. From modern interfaces to compelling digital visuals, every project is crafted to communicate, inspire, and stand out.</p>
-            <label for="#">DESIGNS</label>
+        <div class="copy off" id="copyB">
+          <p>
+            Interfaces and digital visuals, designed with attention to every
+            detail.
+          </p>
+          <h1>
+            <span>— and become</span><span><em>design</em> that stays.</span>
+          </h1>
+          <p style="margin-top: 28px">
+            <a class="btn" href="#work">See my work</a>
+          </p>
         </div>
-
-        <div class="image-set">
-            <i class="fa-solid fa-circle" style="color: #C9A45C;"></i>
-            <div class="shot"></div>
-        </div>
-
-        <div class="tablet-set">
-            <i class="fa-solid fa-circle" style="color: #C9A45C;"></i>
-            <div class="tablet"></div>
-        </div>
-
-        <div class="cellphone-set">
-            <i class="fa-solid fa-circle" style="color: #C9A45C;"></i>
-            <div class="cell"></div>
-        </div>
+      </div>
     </section>
-</body>
+
+    <section id="skills" class="pad">
+      <h2 class="rv">Designed, modeled<br />and <em>built.</em></h2>
+      <div class="stats rv">
+        <div>
+          <b>UI / UX</b>
+          <p>Clear, usable interfaces</p>
+        </div>
+        <div>
+          <b>Visual</b>
+          <p>Creative direction</p>
+        </div>
+        <div>
+          <b>3D</b>
+          <p>Volume, light, material</p>
+        </div>
+        <div>
+          <b>Code</b>
+          <p>From layout to browser</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="stick">
+        <div class="track" id="track">
+          <article class="slide">
+            <div>
+              <div class="eye">Project 01 / 06</div>
+              <h3>Arino<br />Imóveis</h3>
+              <p>Real estate website: an elegant serif headline over architectural photography, with a clear path to browse properties.</p>
+            </div>
+            <div class="card foto-arino" role="img" aria-label="Arino Imóveis screen"></div>
+          </article>
+          <article class="slide">
+            <div>
+              <div class="eye">Project 02 / 06</div>
+              <h3>Apex<br />Lab</h3>
+              <p>Landing page for an independent digital lab, built around an iridescent 3D shape and glass-style navigation.</p>
+            </div>
+            <div class="card foto-apex" role="img" aria-label="Apex Lab screen"></div>
+          </article>
+          <article class="slide">
+            <div>
+              <div class="eye">Project 03 / 06</div>
+              <h3>Claude<br />Concept</h3>
+              <p>Landing page concept for Claude: warm textured background, floating cards and terracotta accents.</p>
+            </div>
+            <div class="card foto-claude" role="img" aria-label="Claude Concept screen"></div>
+          </article>
+          <article class="slide">
+            <div>
+              <div class="eye">Project 04 / 06</div>
+              <h3>Kindly<br />Community</h3>
+              <p>Community platform landing page with expressive type on a dark background and a clear sign-up action.</p>
+            </div>
+            <div class="card foto-kindly" role="img" aria-label="Kindly Community screen"></div>
+          </article>
+          <article class="slide">
+            <div>
+              <div class="eye">Project 05 / 06</div>
+              <h3>404<br />Error Page</h3>
+              <p>An error page with a tech look: oversized numbers, fine lines and a single button back home.</p>
+            </div>
+            <div class="card foto-error404" role="img" aria-label="404 Error Page screen"></div>
+          </article>
+          <article class="slide">
+            <div>
+              <div class="eye">Project 06 / 06</div>
+              <h3>Music<br />App</h3>
+              <p>Three mobile screens: now playing, liked songs and lock screen, each with its own color mood.</p>
+            </div>
+            <div class="card foto-music" role="img" aria-label="Music App screen"></div>
+          </article>
+        </div>
+        <button class="arrow prev" aria-label="Previous project">←</button
+        ><button class="arrow next" aria-label="Next project">→</button
+        ><i class="bar" id="bar"></i>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="pad">
+        <h2 class="rv">
+          A sketch becomes a product,<br /><em>one stage at a time.</em>
+        </h2>
+      </div>
+      <div class="proc">
+        <div>
+          <div class="stage">
+            <em>01 / RESEARCH</em>
+            <h3>It starts with the person, not the pixel.</h3>
+            <p>Goals, audience and constraints come first.</p>
+          </div>
+          <div class="stage">
+            <em>02 / STRUCTURE</em>
+            <h3>Get the bones right.</h3>
+            <p>Flows, hierarchy and wireframes.</p>
+          </div>
+          <div class="stage">
+            <em>03 / DESIGN</em>
+            <h3>Give it a voice.</h3>
+            <p>Typography, color, composition and prototype.</p>
+          </div>
+          <div class="stage">
+            <em>04 / DELIVERY</em>
+            <h3>Done means it works.</h3>
+            <p>Build, test on different screens and refine.</p>
+          </div>
+        </div>
+        <div class="pcard" id="pcard" aria-hidden="true">
+          <div class="on"></div>
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="band">
+      <h2 class="rv">gabriel.<br />Design meets technology</h2>
+      <a
+        class="btn rv"
+        href="https://www.linkedin.com/in/gabriel-aquiles-b8b054283/"
+        >Get in touch</a
+      >
+    </section>
+
+    <script src="js/design.js"></script>
+  </body>
 </html>
