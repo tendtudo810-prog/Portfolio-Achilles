@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap");
+
+/* Base do site */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(255, 255, 255);
+  color: #ededed;
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Header / Nav */
+
+nav {
+  background: #ffffff;
+  display: flex;
+  gap: 370px;
+  width: 100%;
+  padding: 30px;
+  position: absolute;
+  top: 6%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  align-items: center;
+}
+
+/* Vídeo da Hero*/
+
+.logo a {
+  color: black;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dot {
+  font-size: 25px;
+  color: black;
+}
+
+.sections {
+  display: flex;
+  gap: 10px;
+}
+
+.sections a {
+  color: black;
+  text-decoration: none;
+}
+
+.btn {
+  display: flex;
+  gap: 20px;
+}
+
+.git,
+.link {
+  padding: 13px 20px;
+  border-radius: 4px;
+  border: 1px solid #4b4b4b65;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.git {
+  background: #191919;
+  color: #f3f3ea;
+}
+
+.link {
+  background: #fff;
+  color: #151517;
+}
+
+.git:hover {
+  background: #fff;
+  color: #151517;
+  transform: scale(1.1);
+}
+
+.link:hover {
+  background: #151517;
+  color: #cfcfcf;
+  transform: scale(1.1);
+}
+
+/* Fundo personalizado */
+
+.bg {
+  width: 90%;
+  position: absolute;
+  top: 82%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 10px;
+  border: 1px solid #adadad42;
+}
+
+.info {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #151517;
+}
+
+.lbl {
+    background: #cccccc42;
+    color: #151517;
+    border: 1px solid #ededed;
+    border-radius: 20px;
+    padding: 10px;
+    width: 1900px;
+}
